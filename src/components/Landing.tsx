@@ -17,14 +17,14 @@ const Landing = () => {
             </h1>
           </div>
           <div className="landing-info">
-            <h3>A Data Science</h3>
+            <h3>A Software &amp; AI</h3>
             <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Student</div>
-              <div className="landing-h2-2">ML Enthusiast</div>
+              <div className="landing-h2-1">Developer</div>
+              <div className="landing-h2-2">ML Engineer</div>
             </h2>
             <h2>
-              <div className="landing-h2-info">Student</div>
-              <div className="landing-h2-info-1">ML Enthusiast</div>
+              <div className="landing-h2-info">Developer</div>
+              <div className="landing-h2-info-1">ML Engineer</div>
             </h2>
           </div>
         </div>

@@ -12,11 +12,12 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Data Science student at UPES specializing in machine learning and
-          analytics. Experienced in building predictive models and applying
-          data-driven techniques across healthcare, real estate, and marketing
-          domains. Proficient in Python, SQL, and data visualization, with a strong
-          foundation in problem-solving and model evaluation.
+          Computer Science Engineering student at UPES graduating in 2027 with
+          hands-on experience in machine learning, full-stack development, REST
+          APIs, mobile application development, and data-driven systems.
+          Proficient in Python, Java, TypeScript, ASP.NET Core, React Native,
+          SQL, and Git, with a growing focus on AI-native and modern software
+          engineering.
         </p>
       </div>
 

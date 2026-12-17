@@ -87,19 +87,21 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>MACHINE LEARNING</h3>
-              <h4>Building Predictive Models</h4>
+              <h3>AI &amp; MACHINE LEARNING</h3>
+              <h4>Building Intelligent &amp; Predictive Systems</h4>
               <p>
-                Developing and deploying robust ML algorithms. From regression to classification and forecasting, I build models that uncover hidden patterns.
+                Developing and deploying robust ML and RAG systems. From
+                hybrid retrieval and LLM pipelines to regression, classification,
+                and time-series forecasting.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Python</div>
                 <div className="what-tags">Scikit-learn</div>
-                <div className="what-tags">Random Forest</div>
-                <div className="what-tags">Regression</div>
-                <div className="what-tags">Classification</div>
-                <div className="what-tags">Jupyter Notebook</div>
+                <div className="what-tags">RAG &amp; LLMs</div>
+                <div className="what-tags">Time-Series</div>
+                <div className="what-tags">GARCH / ARIMA</div>
+                <div className="what-tags">Streamlit</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -123,20 +125,21 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DATA ANALYSIS</h3>
-              <h4>Extracting Actionable Insights</h4>
+              <h3>FULL-STACK &amp; DATA</h3>
+              <h4>End-to-End Apps &amp; Analytics</h4>
               <p>
-                Transforming raw data into meaningful visualizations. From EDA to complex dashboards, I help drive data-informed decisions.
+                Building scalable mobile and web applications backed by REST
+                APIs, alongside interactive dashboards and data pipelines.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">SQL</div>
+                <div className="what-tags">React Native</div>
+                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">ASP.NET Core</div>
+                <div className="what-tags">SQL Server</div>
                 <div className="what-tags">Power BI</div>
-                <div className="what-tags">Tableau</div>
-                <div className="what-tags">Pandas</div>
-                <div className="what-tags">NumPy</div>
-                <div className="what-tags">Feature Engineering</div>
-                <div className="what-tags">EDA</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">Pandas &amp; NumPy</div>
               </div>
               <div className="what-arrow"></div>
             </div>

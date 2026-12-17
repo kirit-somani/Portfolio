@@ -222,7 +222,7 @@ const TechStack = () => {
           <span>ML &amp; Analytics:</span> Regression, Classification, Random Forest, Time Series Forecasting
         </div>
         <div className="tech-label-item">
-          <span>Tools:</span> Git, GitHub, Jupyter Notebook, MS Office
+          <span>Tools:</span> Git, GitHub, Jupyter Notebook, MS Office, Docker
         </div>
         <div className="tech-label-item">
           <span>Web/Frameworks:</span> HTML, Flask, Streamlit
@@ -234,7 +234,10 @@ const TechStack = () => {
           <span>Concepts:</span> EDA, Feature Engineering, Model Evaluation
         </div>
         <div className="tech-label-item">
-          <span>Mobile & Backend:</span> React Native, Redux Toolkit, ASP.NET Core, Entity Framework Core, SQL Server, REST APIs, JWT Authentication
+          <span>AI Development Tools:</span> GitHub Copilot, Claude, Gemini, Cursor
+        </div>
+        <div className="tech-label-item">
+          <span>Mobile &amp; Backend:</span> React Native, Redux Toolkit, ASP.NET Core, Entity Framework Core, SQL Server, REST APIs, JWT Authentication
         </div>
       </div>
     </div>

@@ -46,6 +46,27 @@ const projects = [
     image: "images/task_management.png",
     link: "https://github.com/kirit-somani/Task-Management-System",
   },
+  {
+    title: "NCERT Science AI Tutor (Curiosity Tutor)",
+    category: "AI / Hybrid RAG System",
+    tools: "Python, Hybrid RAG (BM25 + Embeddings), Cross-Encoder, Groq LLM, Docker",
+    image: "images/study_buddy.png",
+    link: "https://github.com/kirit-somani/Study-Buddy-6-7-class-",
+  },
+  {
+    title: "StudyRAG — AI-Powered Study Assistant",
+    category: "Generative AI / RAG",
+    tools: "Python, Streamlit, RAG, Vector Search, PDF Ingestion, Quiz & Flashcards",
+    image: "images/study_rag.png",
+    link: "https://github.com/kirit-somani/Rag-Based-Study-Application-",
+  },
+  {
+    title: "HSBC Technical Interview Prep Workbook",
+    category: "Interactive Study Platform",
+    tools: "HTML/CSS, Python, SQL, DSA, DBMS, OS & Networks",
+    image: "images/hsbc_workbook.png",
+    link: "https://github.com/kirit-somani/HSBC-technical-round-workbook-Helpguide",
+  },
 ];
 
 const Work = () => {
@@ -111,7 +132,7 @@ const Work = () => {
                   <div className="carousel-content">
                     <div className="carousel-info">
                       <div className="carousel-number">
-                        <h3>0{index + 1}</h3>
+                        <h3>{String(index + 1).padStart(2, "0")}</h3>
                       </div>
                       <div className="carousel-details">
                         <h4>{project.title}</h4>

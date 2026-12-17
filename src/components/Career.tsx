@@ -44,15 +44,30 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Operations Support</h4>
+                <h4>Operations Support Intern</h4>
                 <h5>Vibgyora Innovision Pvt. Ltd.</h5>
               </div>
               <h3>JUN 2025</h3>
             </div>
             <p>
-              Assisted in operational and organizational support tasks,
-              contributing to smoother workflows. Supported team coordination
-              activities and improved efficiency through structured execution.
+              Supported day-to-day operations and cross-team coordination under
+              tight timelines. Contributed to process improvements that
+              streamlined task handoffs and improved team collaboration.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Mobile &amp; Backend Intern</h4>
+                <h5>InTimeTec Visionsoft Pvt. Ltd.</h5>
+              </div>
+              <h3>JUN 2026</h3>
+            </div>
+            <p>
+              Built and enhanced features for a mobile application including
+              authentication, attendance tracking, task management, and push
+              notifications with REST APIs. Tested APIs with Swagger, debugged
+              full-stack issues, and maintained technical documentation.
             </p>
           </div>
         </div>
